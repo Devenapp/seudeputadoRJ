@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-22T13:24:02Z",
+  "atualizadoEm": "2026-12-24T13:09:07Z",
   "dados": [
     {
       "id": 178937,
@@ -79,9 +79,9 @@
         "9": 41865.74,
         "10": 50515.66,
         "11": 39193.18,
-        "12": 709.14
+        "12": 6559.14
       },
-      "projetosApresentados": 51,
+      "projetosApresentados": 52,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -107,7 +107,7 @@
         "9": 31642.96,
         "10": 50805.04,
         "11": 86076.09,
-        "12": 2098.68
+        "12": 2543.93
       },
       "projetosApresentados": 61,
       "presencaPlenario": "N/D",
@@ -137,7 +137,7 @@
         "11": 44306.98,
         "12": 1652.76
       },
-      "projetosApresentados": 86,
+      "projetosApresentados": 88,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -163,7 +163,7 @@
         "9": 17010.27,
         "10": 33491.76,
         "11": 48563.8,
-        "12": 3230.9
+        "12": 3459.84
       },
       "projetosApresentados": 77,
       "presencaPlenario": "N/D",
@@ -191,9 +191,9 @@
         "9": 32725.2,
         "10": 38613.52,
         "11": 23515.87,
-        "12": 582.63
+        "12": 783.4
       },
-      "projetosApresentados": 117,
+      "projetosApresentados": 118,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -245,9 +245,9 @@
         "7": 40650.84,
         "8": 26619.95,
         "9": 33817.82,
-        "10": 36338.98,
-        "11": 34197.52,
-        "12": 610.45
+        "10": 36588.46,
+        "11": 36213.11,
+        "12": 4965.42
       },
       "projetosApresentados": 48,
       "presencaPlenario": "N/D",
@@ -275,9 +275,9 @@
         "9": 9992.49,
         "10": 38276.66,
         "11": 12146.54,
-        "12": 2699.97
+        "12": 3587.49
       },
-      "projetosApresentados": 46,
+      "projetosApresentados": 47,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -303,9 +303,9 @@
         "9": 12558.29,
         "10": 111289.36,
         "11": 18947.0,
-        "12": 0.0
+        "12": 75798.0
       },
-      "projetosApresentados": 75,
+      "projetosApresentados": 77,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -322,12 +322,12 @@
       "gastosMensais": {
         "1": 27124.27,
         "2": 32168.67,
-        "3": 23878.18,
-        "4": 28936.97,
+        "3": 21426.78,
+        "4": 26737.61,
         "5": 35418.13,
         "6": 20579.08,
-        "7": 38238.86,
-        "8": 23744.95,
+        "7": 36605.07,
+        "8": 21003.31,
         "9": 19411.94,
         "10": 17427.7,
         "11": 17952.56,
@@ -357,9 +357,9 @@
         "7": 30579.15,
         "8": 17767.69,
         "9": 20301.65,
-        "10": 19567.48,
+        "10": 43567.48,
         "11": 15560.94,
-        "12": 1216.28
+        "12": 17922.35
       },
       "projetosApresentados": 11,
       "presencaPlenario": "N/D",
@@ -389,7 +389,7 @@
         "11": 12798.78,
         "12": 1917.33
       },
-      "projetosApresentados": 49,
+      "projetosApresentados": 51,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -417,7 +417,7 @@
         "11": 59918.95,
         "12": 0.0
       },
-      "projetosApresentados": 57,
+      "projetosApresentados": 58,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -473,7 +473,7 @@
         "11": 8294.94,
         "12": 769.97
       },
-      "projetosApresentados": 48,
+      "projetosApresentados": 49,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -498,7 +498,7 @@
         "8": 28966.2,
         "9": 24328.15,
         "10": 32363.07,
-        "11": 20174.95,
+        "11": 30174.95,
         "12": 1753.51
       },
       "projetosApresentados": 47,
@@ -578,14 +578,14 @@
         "4": 61981.51,
         "5": 37478.58,
         "6": 38958.55,
-        "7": 45738.42,
-        "8": 35341.13,
-        "9": 28926.25,
-        "10": 58931.39,
-        "11": 62830.41,
-        "12": 1800.18
+        "7": 23990.69,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0
       },
-      "projetosApresentados": 73,
+      "projetosApresentados": 74,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -639,7 +639,7 @@
         "9": 29864.54,
         "10": 31404.56,
         "11": 17198.72,
-        "12": 0.0
+        "12": 1904.83
       },
       "projetosApresentados": 79,
       "presencaPlenario": "N/D",
@@ -697,7 +697,7 @@
         "11": 37457.84,
         "12": 4862.97
       },
-      "projetosApresentados": 354,
+      "projetosApresentados": 359,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -725,7 +725,7 @@
         "11": 6156.51,
         "12": 2291.53
       },
-      "projetosApresentados": 108,
+      "projetosApresentados": 110,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -809,7 +809,7 @@
         "11": 62454.6,
         "12": 51570.42
       },
-      "projetosApresentados": 131,
+      "projetosApresentados": 134,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -837,7 +837,7 @@
         "11": 67096.62,
         "12": 13877.27
       },
-      "projetosApresentados": 114,
+      "projetosApresentados": 116,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -863,7 +863,7 @@
         "9": 17923.84,
         "10": 24989.48,
         "11": 27314.04,
-        "12": 172.72
+        "12": 2422.57
       },
       "projetosApresentados": 84,
       "presencaPlenario": "N/D",
@@ -893,7 +893,7 @@
         "11": 33778.46,
         "12": 0.0
       },
-      "projetosApresentados": 576,
+      "projetosApresentados": 583,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -921,7 +921,7 @@
         "11": 98174.27,
         "12": 2700.02
       },
-      "projetosApresentados": 124,
+      "projetosApresentados": 125,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -977,7 +977,7 @@
         "11": 10934.43,
         "12": 104575.88
       },
-      "projetosApresentados": 54,
+      "projetosApresentados": 55,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -1005,7 +1005,7 @@
         "11": 99861.62,
         "12": 3311.06
       },
-      "projetosApresentados": 110,
+      "projetosApresentados": 111,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -1033,7 +1033,7 @@
         "11": 36796.49,
         "12": 0.0
       },
-      "projetosApresentados": 46,
+      "projetosApresentados": 47,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -1059,9 +1059,9 @@
         "9": 18254.67,
         "10": 60160.29,
         "11": 53156.96,
-        "12": 295.14
+        "12": 1240.14
       },
-      "projetosApresentados": 120,
+      "projetosApresentados": 122,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -1141,9 +1141,9 @@
         "7": 29451.67,
         "8": 31757.41,
         "9": 26887.3,
-        "10": 43477.45,
-        "11": 39472.03,
-        "12": 1568.18
+        "10": 69477.45,
+        "11": 65472.03,
+        "12": 1833.09
       },
       "projetosApresentados": 13,
       "presencaPlenario": "N/D",
@@ -1198,7 +1198,7 @@
         "8": 30531.72,
         "9": 17778.28,
         "10": 14861.42,
-        "11": 12292.38,
+        "11": 14092.38,
         "12": 250.0
       },
       "projetosApresentados": 61,
@@ -1257,7 +1257,7 @@
         "11": 23341.71,
         "12": 781.91
       },
-      "projetosApresentados": 119,
+      "projetosApresentados": 121,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     },
@@ -1281,11 +1281,11 @@
         "7": 32588.35,
         "8": 30227.77,
         "9": 18030.35,
-        "10": 29149.72,
-        "11": 13054.14,
-        "12": 317.64
+        "10": 36516.3,
+        "11": 13805.04,
+        "12": 967.64
       },
-      "projetosApresentados": 112,
+      "projetosApresentados": 113,
       "presencaPlenario": "N/D",
       "assessores": "N/D"
     }
